@@ -1,0 +1,12 @@
+{
+  "files": [
+    {
+      "csv": "example_input.csv",
+      "fasta": "example_input.fa",
+      "records": 2,
+      "min_length": 4,
+      "max_length": 8
+    }
+  ],
+  "total_records": 2
+}

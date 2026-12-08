@@ -1,0 +1,10 @@
+# Local model resources are distributed as Release assets.
+weights/*.pth
+*.pt
+outputs/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
