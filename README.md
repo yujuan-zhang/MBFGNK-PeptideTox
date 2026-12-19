@@ -1,6 +1,6 @@
 # MBFGNK-PeptideTox
 
-> **Publication:** *Journal of Chemical Information and Modeling* (2026). [Read the paper](https://doi.org/10.1021/acs.jcim.6c02423).
+> **Publication:** Xin Li, Jinzhou Wu, Rui Wang, Donglin He, Yu-Juan Zhang. A Multimodal Geometric Learning Framework for Interpretable Peptide Toxicity Prediction. *Journal of Chemical Information and Modeling*, 2026, 66(21): 14068–14088. [https://doi.org/10.1021/acs.jcim.6c02423](https://doi.org/10.1021/acs.jcim.6c02423)
 
 ## What it does
 
@@ -131,4 +131,4 @@ outputs/                Generated training outputs (ignored by Git)
 
 ### Citation
 
-Xin Li, Jinzhou Wu, Rui Wang, Donglin He, and Yu-Juan Zhang. “A Multimodal Geometric Learning Framework for Interpretable Peptide Toxicity Prediction.” *Journal of Chemical Information and Modeling* (2026). [DOI 10.1021/acs.jcim.6c02423](https://doi.org/10.1021/acs.jcim.6c02423).
+Xin Li, Jinzhou Wu, Rui Wang, Donglin He, Yu-Juan Zhang. A Multimodal Geometric Learning Framework for Interpretable Peptide Toxicity Prediction. *Journal of Chemical Information and Modeling*, 2026, 66(21): 14068–14088. [https://doi.org/10.1021/acs.jcim.6c02423](https://doi.org/10.1021/acs.jcim.6c02423)
